@@ -1,5 +1,9 @@
 # Delegating to AI Agents: Interfaces That Make Checking Easy
 
+GitHub URL: https://github.com/amedlima/hci-ai-project
+
+Website URL: https://delegatingai.online/
+
 A prototype web app and user study for LZSCC.241 Human-Computer Interaction (Project 6).
 
 ## What is this project?
@@ -135,6 +139,4 @@ We use AI tools in this project as allowed by the course. This table states whic
 | Claude Code | [Assisted with] Frontend (React.js), Python FastAPI and wrote the CSS stylesheets | `implementation/` | Alexandr Tichonov |  
 
 
-## Licence
 
-TBC
