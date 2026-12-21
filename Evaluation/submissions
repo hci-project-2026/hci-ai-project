@@ -1,0 +1,1262 @@
+[
+  {
+    "submission_id": 4,
+    "participant_id": "P02",
+    "set_id": "set3",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "AI-assisted researcher session"
+  },
+  {
+    "submission_id": 5,
+    "participant_id": "P02",
+    "set_id": "set1",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "incorrect",
+        "correction_provided": true
+      }
+    ],
+    "study_scope": "AI-assisted researcher session"
+  },
+  {
+    "submission_id": 6,
+    "participant_id": "P02",
+    "set_id": "set2",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "incorrect",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "AI-assisted researcher session"
+  },
+  {
+    "submission_id": 8,
+    "participant_id": "P03",
+    "set_id": "set2",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 9,
+    "participant_id": "P03",
+    "set_id": "set3",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "incorrect",
+        "correction_provided": true
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 11,
+    "participant_id": "P03",
+    "set_id": "set1",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 13,
+    "participant_id": "P01",
+    "set_id": "set1",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "incorrect",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "incorrect",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 15,
+    "participant_id": "P01",
+    "set_id": "set2",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 16,
+    "participant_id": "P01",
+    "set_id": "set3",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "incorrect",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "incorrect",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 40,
+    "participant_id": "P06",
+    "set_id": "set2",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 41,
+    "participant_id": "P06",
+    "set_id": "set3",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 43,
+    "participant_id": "P05",
+    "set_id": "set2",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Duplicate participant ID; linkage uncertain"
+  },
+  {
+    "submission_id": 45,
+    "participant_id": "P05",
+    "set_id": "set1",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "incorrect",
+        "correction_provided": true
+      }
+    ],
+    "study_scope": "Duplicate participant ID; linkage uncertain"
+  },
+  {
+    "submission_id": 51,
+    "participant_id": "P05",
+    "set_id": "set3",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Duplicate participant ID; linkage uncertain"
+  },
+  {
+    "submission_id": 52,
+    "participant_id": "P06",
+    "set_id": "set1",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 62,
+    "participant_id": "P04",
+    "set_id": "set2",
+    "condition": "A",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S2-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C08",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C09",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S2-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S2-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 63,
+    "participant_id": "P04",
+    "set_id": "set3",
+    "condition": "C",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S3-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C02",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C03",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C05",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C06",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S3-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C08",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S3-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  },
+  {
+    "submission_id": 65,
+    "participant_id": "P04",
+    "set_id": "set1",
+    "condition": "B",
+    "status": "sign_off",
+    "claims": [
+      {
+        "claim_id": "S1-C01",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C02",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C03",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C04",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C05",
+        "judgement": "incorrect",
+        "correction_provided": true
+      },
+      {
+        "claim_id": "S1-C06",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C07",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C08",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C09",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C10",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C11",
+        "judgement": "correct",
+        "correction_provided": false
+      },
+      {
+        "claim_id": "S1-C12",
+        "judgement": "correct",
+        "correction_provided": false
+      }
+    ],
+    "study_scope": "Main study ID"
+  }
+]
