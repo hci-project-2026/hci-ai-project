@@ -16,12 +16,13 @@ A prototype web app and user study for LZSCC.241 Human-Computer Interaction, Pro
 4. [Install (Ubuntu)](#4-install-ubuntu)
 5. [Compile and run](#5-compile-and-run)
 6. [Example of expected output](#6-example-of-expected-output)
-7. [Reproducing the analysis](#7-reproducing-the-analysis)
-8. [Logged data](#8-logged-data)
-9. [What is simulated](#9-what-is-simulated)
-10. [Data and privacy](#10-data-and-privacy)
-11. [AI-use statement](#11-ai-use-statement)
-12. [Documentation](#12-documentation)
+7. [User study and results](#7-user-study-and-results)
+8. [Reproducing the results](#8-reproducing-the-results)
+9. [Logged data](#9-logged-data)
+10. [What is simulated](#10-what-is-simulated)
+11. [Data and privacy](#11-data-and-privacy)
+12. [AI-use statement](#12-ai-use-statement)
+13. [Documentation](#13-documentation)
  
 ## 1. What the project is
  
@@ -39,7 +40,7 @@ The app has three conditions, compared in a within-subject study:
 | B | The same summary with source links; clicking a sentence highlights its source row in the documents. |
 | C | Our design: the summary as claim cards with the agent's status (Supported, Uncertain, Discrepancy), sources side by side, approve or reject per claim, a "Changes since last year" view, a blocked sign-off until every claim is decided, and an audit log. |
  
-Every participant uses all three conditions, in counterbalanced order, each with a different synthetic client file. Every summary contains five deliberately planted mistakes.
+Every participant uses all three conditions, each with a different synthetic client file. Every summary has 12 claims, five of them with deliberately planted mistakes.
  
 ## 2. Repository structure
  
@@ -47,11 +48,12 @@ Every participant uses all three conditions, in counterbalanced order, each with
 |---|---|
 | [`implementation/backend/`](./implementation/backend) | FastAPI backend (Python): serves the client files, saves sign-offs and rejections, logs every interaction |
 | [`implementation/frontend/`](./implementation/frontend) | React frontend (Vite): Conditions A, B and C |
-| [`implementation/backend/data/content/`](./implementation/backend/data/content) | The four synthetic client files the app loads (practice set and Sets 1–3) |
-| [`evaluation/`](./evaluation) | Study protocol, consent form, questionnaires, interview guide, the anonymised study data and the analysis script |
+| [`implementation/backend/data/`](./implementation/backend/data) | The four synthetic client files the app loads (`content/`) and the answer keys (`answer_keys.json`) |
+| [`Evaluation/`](./Evaluation) | Study materials, questionnaire responses and the scored study data (sections 7–9) |
 | [`study-materials/`](./study-materials) | Readable versions of the synthetic documents and AI summaries, answer keys, counterbalancing plan |
 | [`Research/`](./Research) | Literature review, existing solutions, secondary user research, user requirements |
 | [`Design/`](./Design) | Design document: alternatives, storyboard, wireframes, design rationale, low-fidelity test |
+| [`Project-Demo-Video/`](./Project-Demo-Video) | Link to the recorded demo of the app |
  
 ## 3. Required software and versions
  
@@ -59,8 +61,8 @@ Every participant uses all three conditions, in counterbalanced order, each with
 |---|---|---|
 | Ubuntu | 22.04 or 24.04 | Operating system (also runs on macOS and Windows) |
 | Git | any recent version | Downloading the repository |
-| [uv](https://docs.astral.sh/uv/) | 0.5 or newer | Installs Python 3.12 and all Python packages, runs the backend and the analysis |
-| Python | 3.12 (installed by uv) | Backend and analysis |
+| [uv](https://docs.astral.sh/uv/) | 0.5 or newer | Installs Python 3.12 and all Python packages, runs the backend |
+| Python | 3.12 (installed by uv) | Backend |
 | [Node.js](https://nodejs.org/) | 22.12 or newer (or 20.19+) | Installs and runs the frontend; required by Vite |
 | npm | comes with Node.js | Installs the frontend packages |
 | A web browser | recent Chrome or Firefox | Using the prototype |
@@ -75,7 +77,6 @@ Exact package versions are pinned in `implementation/backend/uv.lock` and `imple
 | React and React DOM | 19.3.1 |
 | Vite | 8.3.8 |
 | @vitejs/plugin-react | 6.3.0 |
-| Analysis: pandas, matplotlib, scipy, tabulate | installed automatically by `uv run --with` (section 7) |
  
 ## 4. Install (Ubuntu)
  
@@ -106,7 +107,7 @@ node --version              # must show v22.12.0 or newer
 **4. Download the repository**
  
 ```bash
-git clone https://github.com/amedlima/hci-ai-project.git
+git clone https://github.com/hci-project-2026/hci-ai-project.git
 cd hci-ai-project
 ```
  
@@ -150,7 +151,9 @@ npm run dev
  
 **Using the app:** enter a participant ID (P01, P02, …; P00 is for testing), choose a condition (A, B or C) and a client file (practice set or Set 1–3), check the summary against the documents, and sign off or reject.
  
-Tested on an Ubuntu lab computer: [yes, on DATE / not yet].
+The same app is also hosted at https://delegatingai.online/, so it can be used without installing anything.
+ 
+Tested on an Ubuntu lab computer: Yes
  
 ## 6. Example of expected output
  
@@ -169,11 +172,9 @@ INFO:     Application startup complete.
   ➜  Local:   http://localhost:5173/
 ```
  
-**In the browser:** the condition and set buttons at the top, the AI agent's summary (marked "DRAFT - not approved") on the left, the client's documents on the right, and "Reject" and "Sign off" at the bottom right.
+**In the browser:** the condition and set buttons at the top, the AI agent's summary (marked "DRAFT - not approved") on the left, the client's documents on the right, and "Reject" and "Sign off" at the bottom right. The [demo video](./Project-Demo-Video) shows all three conditions in use.
  
-![Condition C in the browser](evaluation/screenshots/condition_c.png)
- 
-**Files the app writes.** Each sign-off or rejection is appended to `implementation/backend/data/submissions.json`, and every interaction to `implementation/backend/data/audit_log.json`. One submission looks like this (shortened):
+**Files the app writes.** Each sign-off or rejection is appended to `implementation/backend/data/submissions.json`, and every interaction to `implementation/backend/data/audit_log.json`. Both files are created on first use and are not committed from the app folder (see `.gitignore`). One submission looks like this (shortened):
  
 ```json
 {
@@ -199,66 +200,92 @@ One audit-log event:
   "client_time": "2026-12-08T10:18:03.201Z", "logged_at": "2026-12-08T10:18:03.215+00:00" }
 ```
  
-Both files are created automatically on first use and are not committed from the app folder (see `.gitignore`); the anonymised study data is in `evaluation/data/` (section 8).
+## 7. User study and results
  
-## 7. Reproducing the analysis
+**Design.** Within-subject: every participant reviewed one client file in each condition (A, B and C), and each condition was paired with each set twice across participants. Participants read the instructions and gave consent first; after each task they answered a short questionnaire; after Condition C they filled in the System Usability Scale (SUS); at the end they answered three open feedback questions. A pilot run checked the app and the logging first and is not part of the results.
  
-The analysis script scores the logged decisions against the answer keys, adds the questionnaire answers, and writes tables, charts and a report against our acceptance criteria. It needs only uv: `uv run --with` installs the analysis packages into a temporary environment.
+**Scored dataset.** Six participant IDs (P01–P06), 18 tasks and 216 claim decisions. Pilot records, practice runs, incomplete submissions and repeated attempts were removed before scoring. Participant ID P05 was used twice by mistake; only the first person's submissions and survey answers are kept.
  
-From the repository root:
+**Measures.**
  
-```bash
-uv run --python 3.12 --with pandas --with matplotlib --with scipy --with tabulate \
-  python evaluation/analysis/analyse.py \
-  --logs evaluation/data \
-  --keys implementation/backend/data/answer_keys.json \
-  --questionnaires evaluation/data \
-  --out evaluation/results
-```
+| Measure | How it is scored | Source |
+|---|---|---|
+| Errors found | Planted mistakes the participant marked incorrect, out of 5 per task | `Evaluation/submissions`, answer keys |
+| Correct claims rejected | Correct claims the participant marked incorrect, out of 7 per task | `Evaluation/submissions`, answer keys |
+| Workload | NASA-TLX, six dimensions, after each task | `HCI_Post_Task_Responses.xlsx` |
+| Confidence and responsibility | Confidence in the reviewed summary; who is responsible and why | `HCI_Post_Task_Responses.xlsx` |
+| Usability of Condition C | SUS, 0–100 | `HCI_SUS_Responses.xlsx` |
+| Preference and improvements | Easiest interface for finding mistakes, preferred interface, what to improve in C | `HCI_Final_Study_Feedback.xlsx` |
  
-**Expected output** in the terminal:
+**Main results.**
  
-```text
-Done: [N] participants, [3×N] tasks -> evaluation/results
-```
+| Measure | A: Plain | B: Sources | C: Our design |
+|---|---|---|---|
+| Planted errors found | 21/30 (70.0%) | 19/30 (63.3%) | 22/30 (73.3%) |
+| Correct claims rejected | 2/42 (4.8%) | 2/42 (4.8%) | 1/42 (2.4%) |
+| Overall accuracy | 61/72 (84.7%) | 59/72 (81.9%) | 63/72 (87.5%) |
  
-and in `evaluation/results/`:
+- Condition C found the most errors, but only 3.3 percentage points more than A, and it missed the target of finding at least 80% of errors. It met the target of rejecting at most 15% of correct claims.
+- Condition C had a mean SUS score of 73.3 (range 55–90), above the target of 68.
+- Four of the six participants preferred Condition C; two preferred Condition B.
+ 
+With six participants and set difficulty that was not equal, these results are indicative only. The full discussion and limitations are in the final report.
+ 
+## 8. Reproducing the results
+ 
+All results come from the files in `Evaluation/` and the answer keys in `implementation/backend/data/answer_keys.json`.
+ 
+**Error detection and false rejections**
+ 
+1. Open `Evaluation/submissions`. It holds the 18 scored tasks; each task lists every claim with the participant's `judgement` (`correct` or `incorrect`).
+2. For each claim, look up its `claim_id` in `answer_keys.json`, where `is_correct` says whether the claim was really correct.
+3. Count per condition:
+    - **Errors found:** claims with `is_correct: false` that the participant marked `incorrect` (5 per task, 30 per condition).
+    - **Correct claims rejected:** claims with `is_correct: true` that the participant marked `incorrect` (7 per task, 42 per condition).
+    - **Overall accuracy:** errors found plus correct claims kept, out of 72 per condition.
+ 
+**SUS score for Condition C**
+ 
+1. Open `Evaluation/HCI_SUS_Responses.xlsx` and keep the rows whose `Study scope` is not `Second P05 response; excluded` or `Outside P01–P06` (six responses).
+2. For each response: for items 1, 3, 5, 7 and 9 take the answer minus 1; for items 2, 4, 6, 8 and 10 take 5 minus the answer; add them up and multiply by 2.5.
+3. Take the mean of the six scores.
+ 
+**Expected output:**
+ 
+| Measure | A | B | C |
+|---|---|---|---|
+| Errors found | 21/30 (70.0%) | 19/30 (63.3%) | 22/30 (73.3%) |
+| Correct claims rejected | 2/42 (4.8%) | 2/42 (4.8%) | 1/42 (2.4%) |
+| Overall accuracy | 61/72 (84.7%) | 59/72 (81.9%) | 63/72 (87.5%) |
+ 
+SUS for Condition C: mean 73.3 (six responses, range 55–90).
+ 
+## 9. Logged data
+ 
+All study data is in [`Evaluation/`](./Evaluation):
  
 | File | Contents |
 |---|---|
-| `results.md` | Acceptance-criteria table (met / not met), summary per condition, Wilcoxon tests, responsibility answers, set-difficulty and order checks, mistakes found by type |
-| `per_task.csv` | One row per participant and task: mistakes found, false rejections, time, flagged claims inspected, questionnaire answers |
-| `summary_by_condition.csv`, `sus_scores.csv` | Summary tables |
-| `charts/detection.png`, `false_rejections.png`, `time.png`, `tlx.png` | One chart per measure, with each participant shown as a dot |
+| `submissions` | The 18 scored tasks (JSON): participant ID, set, condition, sign-off or rejection, and the judgement of every claim |
+| `audit log` | The 1,667 interaction events of those tasks (JSON): task opened, sentence selected, source opened, approve blocked, sign-off, … |
+| `HCI_Post_Task_Responses.xlsx` | Answers after each task: NASA-TLX, confidence, responsibility |
+| `HCI_SUS_Responses.xlsx` | SUS answers for Condition C |
+| `HCI_Final_Study_Feedback.xlsx` | Final feedback: easiest interface, preferred interface, improvements to C |
+| `HCI_Participant_Instructions.docx`, `HCI_Consent_Form.docx` | The instructions and the consent form template given to participants |
  
-To check the script without the study data, generate a simulated dataset first (clearly labelled; never reported as results):
+Every record has a `study_scope` field that says how it was treated in the analysis:
  
-```bash
-uv run --python 3.12 python evaluation/sample/simulate.py \
-  --keys implementation/backend/data/answer_keys.json --out evaluation/sample/simulated_data
-uv run --python 3.12 --with pandas --with matplotlib --with scipy --with tabulate \
-  python evaluation/analysis/analyse.py --logs evaluation/sample/simulated_data \
-  --keys implementation/backend/data/answer_keys.json \
-  --questionnaires evaluation/sample/simulated_data \
-  --out evaluation/sample/simulated_results --label "SIMULATED DATA"
-```
- 
-How each measure is scored is described in [`evaluation/README.md`](./evaluation/README.md).
- 
-## 8. Logged data
- 
-The anonymised data from the user study is in [`evaluation/data/`](./evaluation/data):
- 
-| File | Contents |
+| `study_scope` | Meaning |
 |---|---|
-| `submissions.json` | Every sign-off and rejection, with each participant's judgement of every sentence |
-| `audit_log.json` | Every interaction, time-stamped (task opened, sentence marked, source opened, approve blocked, sign-off, …) |
-| `questionnaires.csv` | Answers after each task: NASA-TLX, responsibility, trust, ease, clarity, confidence |
-| `sus.csv` | System Usability Scale for Condition C and the preferred condition |
+| `Main study ID` | Main study session, scored |
+| `AI-assisted researcher session` | Session run by a researcher with AI assistance (P02); [explain how it is treated] |
+| `Duplicate participant ID; linkage uncertain` | Records under P05, where the ID was used twice |
+| `First P05 response; retained provisionally` / `Second P05 response; excluded` | The two P05 survey answers; only the first is kept |
+| `Outside P01–P06` | Survey answers from IDs not in the scored dataset (P08, P09); excluded |
  
-Participants appear only as IDs (P01, P02, …). Test entries (P00) and the practice set are excluded by the analysis.
+Participants appear only as IDs (P01, P02, …).
  
-## 9. What is simulated
+## 10. What is simulated
  
 - **The AI agent:** simulated with pre-written summaries that contain deliberately planted mistakes. No live AI model runs.
 - **The client documents:** synthetic, made up for this project. No real client data is used.
@@ -266,28 +293,28 @@ Participants appear only as IDs (P01, P02, …). Test entries (P00) and the prac
  
 Because the AI is simulated, every participant faces exactly the same mistakes, so the conditions can be compared fairly. It also means real AI summaries, which are longer and less predictable, were not tested.
  
-## 10. Data and privacy
+## 11. Data and privacy
  
 - Only synthetic documents are used.
-- All study data is anonymised: participant IDs only, no names, signed consent forms, photos or recordings. The app's ID field accepts only the pattern P00–P99, so names cannot be typed in.
-- The answer keys (`implementation/backend/data/answer_keys.json` and `study-materials/B_researcher_materials_CONFIDENTIAL/`) are needed to reproduce the analysis. The study has finished, so they are now public.
+- All study data is anonymised: participant IDs only, no names, signed consent forms, photos or recordings. Signed consent forms are stored separately and are not in this repository. The app's ID field accepts only the pattern P00–P99, so names cannot be typed in.
+- The answer keys (`implementation/backend/data/answer_keys.json` and `study-materials/B_researcher_materials_CONFIDENTIAL/`) are needed to reproduce the results. The study has finished, so they are now public.
  
-## AI-use statement
-
-We used AI tools as allowed by the course. This table states which tools we used and for which parts; AI-assisted commits are marked in the commit message. Every team member can explain the code they committed.
-
+## 12. AI-use statement
+ 
+We used AI tools as allowed by the course. This table states which tools we used and for which parts; AI-assisted commits are marked in the commit message. Every team member can explain the work they committed.
+ 
 | Tool | Used for | Files | Team member |
 |---|---|---|---|
-| AI tool | Supporting the research documents | `Research/` | Hashir Sarfaraz Mian |
-| Claude  | Synthetic client documents | `study-materials/` | Muslima Akhmedova |
-| Claude  | Storyboard, the design document | `Design/` | Muslima Akhmedova |
-| Claude Code | [Assisted with] Frontend (React.js), Python FastAPI and wrote the CSS stylesheets | `implementation/` | Alexandr Tichonov |  
-
+| [AI tool] | Supporting the research documents | `Research/` | Hashir Sarfaraz Mian |
+| Claude | Synthetic client documents | `study-materials/` | Muslima Akhmedova |
+| Claude | Storyboard, the design document and this README | `Design/`, `README.md` | Muslima Akhmedova |
+| Claude Code | Assisted with the React frontend, the FastAPI backend and the CSS stylesheets | `implementation/` | Alexandr Tichonov |
+| ChatGPT | Counterbalancing scheme, data analysis and documentation of the evaluation | `Evaluation/` | Demirhan Demir |
+| AI tools | Structuring and proofreading the demo README | `Project-Demo-Video/` | Hashir Sarfaraz Mian |
  
-## 12. Documentation
+## 13. Documentation
  
 - Wiki: [Home](../../wiki), [Project Plan](../../wiki/Project-Plan), [Weekly Log](../../wiki/Weekly-Log), [Contributions](../../wiki/Contributions)
 - [Task board](https://github.com/users/amedlima/projects/1)
-- Report: [link or path to the final report]
-
+- [Demo video](./Project-Demo-Video)
 
