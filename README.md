@@ -1,6 +1,6 @@
 # Delegating to AI Agents: Interfaces That Make Checking Easy
 
-**GitHub repository: [https://github.com/amedlima/hci-ai-project](https://github.com/hci-project-2026/hci-ai-project)**
+**GitHub repository: https://github.com/hci-project-2026/hci-ai-project**
  
 Website: https://delegatingai.online/
  
